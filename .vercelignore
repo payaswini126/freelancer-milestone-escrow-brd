@@ -1,0 +1,8 @@
+# Vercel only serves the static site/ folder; keep Python out so it is never detected.
+*.py
+requirements.txt
+/analysis/
+/sql/
+/data/
+/docs/
+/.venv/
