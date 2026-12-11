@@ -1,0 +1,253 @@
+{
+ "headline": {
+  "engagements": 2400,
+  "gmv_inr": 166473000,
+  "freelancer_ghost_pct": 11.3,
+  "client_ghost_pct": 8.4,
+  "dispute_pct": 6.4,
+  "completion_pct": 70.3,
+  "stranded_inr": 13577632,
+  "contract_pct": 36.8,
+  "on_platform_pct": 41.0,
+  "avg_days_to_detect": 22.9,
+  "support_tickets": 2509,
+  "avg_stranded_per_failure": 21620.0
+ },
+ "by_outcome": [
+  {
+   "outcome": "Completed",
+   "n": 1688,
+   "stranded_inr": 0,
+   "avg_days_to_detect": NaN
+  },
+  {
+   "outcome": "Freelancer ghosted",
+   "n": 272,
+   "stranded_inr": 4101913,
+   "avg_days_to_detect": 19.5
+  },
+  {
+   "outcome": "Client ghosted",
+   "n": 202,
+   "stranded_inr": 7036965,
+   "avg_days_to_detect": 35.4
+  },
+  {
+   "outcome": "Disputed",
+   "n": 154,
+   "stranded_inr": 2438754,
+   "avg_days_to_detect": 12.5
+  },
+  {
+   "outcome": "Cancelled mutually",
+   "n": 84,
+   "stranded_inr": 0,
+   "avg_days_to_detect": NaN
+  }
+ ],
+ "by_advance": [
+  {
+   "advance_pct": 0,
+   "n": 332,
+   "freelancer_ghost_pct": 8.4,
+   "client_ghost_pct": 14.5
+  },
+  {
+   "advance_pct": 20,
+   "n": 394,
+   "freelancer_ghost_pct": 8.1,
+   "client_ghost_pct": 8.1
+  },
+  {
+   "advance_pct": 30,
+   "n": 729,
+   "freelancer_ghost_pct": 12.1,
+   "client_ghost_pct": 8.5
+  },
+  {
+   "advance_pct": 50,
+   "n": 767,
+   "freelancer_ghost_pct": 12.6,
+   "client_ghost_pct": 6.9
+  },
+  {
+   "advance_pct": 100,
+   "n": 178,
+   "freelancer_ghost_pct": 15.2,
+   "client_ghost_pct": 3.9
+  }
+ ],
+ "by_contract": [
+  {
+   "terms": "Written contract",
+   "n": 884,
+   "failure_pct": 20.9
+  },
+  {
+   "terms": "Chat / verbal only",
+   "n": 1516,
+   "failure_pct": 29.2
+  }
+ ],
+ "by_milestones": [
+  {
+   "milestones": 1,
+   "n": 1280,
+   "failure_pct": 27.1,
+   "avg_stranded_inr": 30960.0
+  },
+  {
+   "milestones": 2,
+   "n": 572,
+   "failure_pct": 25.3,
+   "avg_stranded_inr": 20532.0
+  },
+  {
+   "milestones": 3,
+   "n": 374,
+   "failure_pct": 27.0,
+   "avg_stranded_inr": 14429.0
+  },
+  {
+   "milestones": 4,
+   "n": 174,
+   "failure_pct": 20.1,
+   "avg_stranded_inr": 11898.0
+  }
+ ],
+ "by_tenure": [
+  {
+   "freelancer_tenure": "New (<6 mo)",
+   "n": 910,
+   "freelancer_ghost_pct": 13.6
+  },
+  {
+   "freelancer_tenure": "2+ yrs",
+   "n": 563,
+   "freelancer_ghost_pct": 10.5
+  },
+  {
+   "freelancer_tenure": "6-24 mo",
+   "n": 927,
+   "freelancer_ghost_pct": 9.6
+  }
+ ],
+ "by_category": [
+  {
+   "category": "Web development",
+   "n": 657,
+   "stranded_inr": 5325328,
+   "failure_pct": 26.6
+  },
+  {
+   "category": "Mobile apps",
+   "n": 233,
+   "stranded_inr": 3417271,
+   "failure_pct": 25.8
+  },
+  {
+   "category": "Data & analytics",
+   "n": 218,
+   "stranded_inr": 1414563,
+   "failure_pct": 27.1
+  },
+  {
+   "category": "UI/UX design",
+   "n": 419,
+   "stranded_inr": 1403799,
+   "failure_pct": 21.7
+  },
+  {
+   "category": "Video editing",
+   "n": 276,
+   "stranded_inr": 1008273,
+   "failure_pct": 31.5
+  },
+  {
+   "category": "Content & SEO",
+   "n": 388,
+   "stranded_inr": 539667,
+   "failure_pct": 26.5
+  },
+  {
+   "category": "Marketing",
+   "n": 209,
+   "stranded_inr": 468731,
+   "failure_pct": 25.4
+  }
+ ],
+ "by_month": [
+  {
+   "month": "2025-04",
+   "n": 183,
+   "freelancer_ghosted": 28,
+   "client_ghosted": 14
+  },
+  {
+   "month": "2025-05",
+   "n": 211,
+   "freelancer_ghosted": 20,
+   "client_ghosted": 14
+  },
+  {
+   "month": "2025-06",
+   "n": 219,
+   "freelancer_ghosted": 26,
+   "client_ghosted": 17
+  },
+  {
+   "month": "2025-07",
+   "n": 206,
+   "freelancer_ghosted": 29,
+   "client_ghosted": 13
+  },
+  {
+   "month": "2025-08",
+   "n": 216,
+   "freelancer_ghosted": 22,
+   "client_ghosted": 9
+  },
+  {
+   "month": "2025-09",
+   "n": 197,
+   "freelancer_ghosted": 20,
+   "client_ghosted": 19
+  },
+  {
+   "month": "2025-10",
+   "n": 190,
+   "freelancer_ghosted": 26,
+   "client_ghosted": 19
+  },
+  {
+   "month": "2025-11",
+   "n": 211,
+   "freelancer_ghosted": 19,
+   "client_ghosted": 33
+  },
+  {
+   "month": "2025-12",
+   "n": 172,
+   "freelancer_ghosted": 19,
+   "client_ghosted": 12
+  },
+  {
+   "month": "2026-01",
+   "n": 205,
+   "freelancer_ghosted": 21,
+   "client_ghosted": 20
+  },
+  {
+   "month": "2026-02",
+   "n": 167,
+   "freelancer_ghosted": 13,
+   "client_ghosted": 12
+  },
+  {
+   "month": "2026-03",
+   "n": 223,
+   "freelancer_ghosted": 29,
+   "client_ghosted": 20
+  }
+ ]
+}

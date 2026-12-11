@@ -1,0 +1,1228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- seo:start -->
+<title>KeptWord BRD: Requirements, RTM &amp; KPIs · Payaswini N</title>
+<meta name="description" content="Full KeptWord BRD: stakeholders, as-is/to-be process maps, 22 functional and 12 non-functional requirements, user stories, RTM and KPIs." />
+<link rel="canonical" href="https://freelancer-milestone-escrow-brd.vercel.app/brd/" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="author" content="Payaswini N" />
+<meta name="theme-color" content="#F6F5F1" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="KeptWord" />
+<meta property="og:locale" content="en_IN" />
+<meta property="og:title" content="KeptWord BRD: Requirements, RTM &amp; KPIs · Payaswini N" />
+<meta property="og:description" content="Full KeptWord BRD: stakeholders, as-is/to-be process maps, 22 functional and 12 non-functional requirements, user stories, RTM and KPIs." />
+<meta property="og:url" content="https://freelancer-milestone-escrow-brd.vercel.app/brd/" />
+<meta property="og:image" content="https://freelancer-milestone-escrow-brd.vercel.app/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="KeptWord Business Requirements Document" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="KeptWord BRD: Requirements, RTM &amp; KPIs · Payaswini N" />
+<meta name="twitter:description" content="Full KeptWord BRD: stakeholders, as-is/to-be process maps, 22 functional and 12 non-functional requirements, user stories, RTM and KPIs." />
+<meta name="twitter:image" content="https://freelancer-milestone-escrow-brd.vercel.app/og-image.png" />
+<meta name="twitter:image:alt" content="KeptWord Business Requirements Document" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://freelancer-milestone-escrow-brd.vercel.app/#website", "name": "KeptWord", "url": "https://freelancer-milestone-escrow-brd.vercel.app/", "inLanguage": "en", "author": {"@type": "Person", "name": "Payaswini N", "url": "https://payaswini-portfolio-seven.vercel.app/", "sameAs": ["https://github.com/payaswini126"]}}, {"@type": "CreativeWork", "name": "KeptWord BRD: Requirements, RTM & KPIs · Payaswini N", "url": "https://freelancer-milestone-escrow-brd.vercel.app/brd/", "description": "Full KeptWord BRD: stakeholders, as-is/to-be process maps, 22 functional and 12 non-functional requirements, user stories, RTM and KPIs.", "genre": "Business Analyst case study", "keywords": "BRD, business analysis, freelancer payments, milestone escrow, requirements traceability matrix, user stories, KPIs, India", "image": "https://freelancer-milestone-escrow-brd.vercel.app/og-image.png", "inLanguage": "en", "dateCreated": "2026-12-11", "sameAs": ["https://github.com/payaswini126/freelancer-milestone-escrow-brd"], "author": {"@type": "Person", "name": "Payaswini N", "url": "https://payaswini-portfolio-seven.vercel.app/", "sameAs": ["https://github.com/payaswini126"]}, "publisher": {"@type": "Person", "name": "Payaswini N", "url": "https://payaswini-portfolio-seven.vercel.app/", "sameAs": ["https://github.com/payaswini126"]}}]}</script>
+<!-- seo:end -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/vendor/lenis.css"><link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" aria-label="Main"><a class="brand" href="/">KeptWord<span aria-hidden="true"> 🔐</span></a>
+<a class="l" href="/#problem">Problem</a><a class="l" href="/#process">Process</a><a class="l" href="/#requirements">Requirements</a><a class="l" href="/#stories">Stories</a><a class="l" href="/#kpis">KPIs</a>
+<a class="cta" href="/brd/">Read the BRD</a></nav>
+<main id="main" class="doc"><p class="mono"><a href="/">← KeptWord showcase</a> · Business Analyst case study</p><h1 style="margin-top:0">Business Requirements Document: KeptWord</h1>
+<p><strong>Milestone escrow and two-sided accountability for Indian freelance projects</strong></p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Organisation</td>
+<td>Gigsquare (fictional Indian freelance marketplace; all company data is SYNTHETIC)</td>
+</tr>
+<tr>
+<td>Author</td>
+<td>Payaswini N, Business Analyst</td>
+</tr>
+<tr>
+<td>Version / date</td>
+<td>1.0 · 11 Dec 2026</td>
+</tr>
+<tr>
+<td>Status</td>
+<td>Draft for sponsor sign-off</td>
+</tr>
+<tr>
+<td>Problem source</td>
+<td>Razorpay Fix My Itch, B2B Services, Itch score 76 (<a href="https://razorpay.com/m/fix-my-itch/">S1</a>)</td>
+</tr>
+</tbody>
+</table>
+<nav class="toc" aria-label="Sections"><a href="#1-executive-summary">1. Executive summary</a><a href="#2-background-and-evidence">2. Background and evidence</a><a href="#3-business-objectives">3. Business objectives</a><a href="#4-scope">4. Scope</a><a href="#5-stakeholders">5. Stakeholders</a><a href="#6-as-is-process-today">6. As-is process (today)</a><a href="#7-to-be-process-with-keptword">7. To-be process (with KeptWord)</a><a href="#8-baseline-analysis-synthetic-data-sql-in-sql-baseline-kpis-sql">8. Baseline analysis (SYNTHETIC data, SQL in sql/baseline_kpis.sql)</a><a href="#9-functional-requirements">9. Functional requirements</a><a href="#10-non-functional-requirements">10. Non-functional requirements</a><a href="#11-business-rules">11. Business rules</a><a href="#12-user-stories">12. User stories</a><a href="#13-requirements-traceability-matrix">13. Requirements traceability matrix</a><a href="#14-kpis-and-targets">14. KPIs and targets</a><a href="#15-risks">15. Risks</a><a href="#16-assumptions-and-constraints">16. Assumptions and constraints</a><a href="#17-sources">17. Sources</a></nav><h2 id="1-executive-summary">1. Executive summary</h2>
+<p>On Indian freelance projects, trust runs on a single advance payment and a chat thread. When a client pays 30-50% up front, some freelancers stop replying (the Fix My Itch question); when a freelancer delivers first, some clients vanish before the final invoice (58-61% of Indian freelancers have gone unpaid at least once, S3/S4). Neither side has a neutral place to hold money, a shared definition of “done”, or an early warning that the other side has gone quiet.</p>
+<p>KeptWord replaces the single off-platform advance with <strong>funded milestones held in a Payment Aggregator escrow</strong>, a <strong>72-hour check-in rhythm</strong> that surfaces silence early, <strong>automatic release or refund on clear timers</strong>, and a <strong>public accountability score</strong> for both sides. In the SYNTHETIC FY2025-26 baseline of 2,400 engagements (₹16,64,73,000 GMV), <strong>11.3%</strong> of engagements ended with the freelancer ghosting, <strong>8.4%</strong> with the client ghosting and <strong>6.4%</strong> in disputes, stranding <strong>₹1,35,77,632</strong>. Silence took <strong>22.9 days</strong> on average to surface.</p>
+<h2 id="2-background-and-evidence">2. Background and evidence</h2>
+<ul>
+<li>India had an estimated 7.7 million gig workers in 2020-21, expected to reach 23.5 million by 2029-30 (<a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=1837277">S2</a>).</li>
+<li>58-61% of Indian freelancers say they have not been paid at least once (<a href="https://www.thehindu.com/business/india-largest-market-for-freelancers/article22406109.ece">S3</a>, <a href="https://razorpay.com/blog/individual-business-and-freelancers/">S4</a>); ~72% have faced months-long delays or cancelled payments (<a href="https://www.linkedin.com/feed/update/urn:li:activity:7042470385287634944">S5</a>).</li>
+<li>There is no statutory milestone or advance-payment protection for freelancers in India; structure has to come from the engagement itself (<a href="https://onentrepreneur.com/what-business-owners-get-wrong-about-freelance-hiring-risk/">S6</a>).</li>
+<li>The ghosting runs both ways: the Fix My Itch question is about freelancers who disappear after a partial payment (<a href="https://razorpay.com/m/fix-my-itch/">S1</a>).</li>
+<li>Escrow-style holding of customer funds must sit with an RBI-authorised payment aggregator's escrow account (<a href="https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=11822">S7</a>). Global marketplaces use funded milestones with a review window (Upwork: 14 days, then auto-release, <a href="https://support.upwork.com/hc/en-us/articles/211063718-How-payments-for-milestones-and-fixed-price-contracts-work">S8</a>).</li>
+</ul>
+<h2 id="3-business-objectives">3. Business objectives</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Objective</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BO-1</td>
+<td>Cut freelancer ghosting after an advance from 11.3% to ≤ 4% of engagements within 2 quarters of launch</td>
+</tr>
+<tr>
+<td>BO-2</td>
+<td>Cut client non-payment after delivery from 8.4% to ≤ 3%</td>
+</tr>
+<tr>
+<td>BO-3</td>
+<td>Reduce money stranded per failed engagement by 60% by capping exposure at one funded milestone</td>
+</tr>
+<tr>
+<td>BO-4</td>
+<td>Detect a silent counterparty in ≤ 5 days instead of ~23 days</td>
+</tr>
+<tr>
+<td>BO-5</td>
+<td>Move 75% of engagement value on-platform (from 41%) so it is covered by protection and the take rate</td>
+</tr>
+</tbody>
+</table>
+<h2 id="4-scope">4. Scope</h2>
+<p><strong>In scope (v1):</strong> fixed-price engagements in INR between Indian clients and freelancers on Gigsquare; milestone scopes, funding, check-ins, submissions, release/refund timers, disputes, accountability score, KYC above ₹10,000, ledger and reconciliation, ops dashboard.</p>
+<p><strong>Out of scope:</strong> hourly contracts, cross-border payments and FX, lending/advances against milestones, legal recovery of past off-platform losses.</p>
+<h2 id="5-stakeholders">5. Stakeholders</h2>
+<table>
+<thead>
+<tr>
+<th>Stakeholder</th>
+<th>Role</th>
+<th>Interest</th>
+<th>Influence</th>
+<th>Needs from KeptWord</th>
+<th>RACI (BRD sign-off)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Clients (SMEs, startups, D2C brands)</td>
+<td>Buyer of services</td>
+<td>High</td>
+<td>High</td>
+<td>Pay only for delivered work; a refund path if the freelancer goes silent</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Freelancers</td>
+<td>Seller of services</td>
+<td>High</td>
+<td>High</td>
+<td>Proof the money exists before starting; guaranteed release on approval or timeout</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Head of Marketplace (sponsor)</td>
+<td>Owns GMV, take rate and NPS</td>
+<td>High</td>
+<td>High</td>
+<td>Fewer failed projects, more on-platform GMV</td>
+<td>A</td>
+</tr>
+<tr>
+<td>Trust &amp; Safety</td>
+<td>Fraud, KYC, accountability scores</td>
+<td>High</td>
+<td>Medium</td>
+<td>Signals for silent parties, repeat offenders and collusion</td>
+<td>R</td>
+</tr>
+<tr>
+<td>Dispute desk (mediators)</td>
+<td>Resolves contested milestones</td>
+<td>High</td>
+<td>Medium</td>
+<td>Evidence in one place, clear SLAs and split rules</td>
+<td>R</td>
+</tr>
+<tr>
+<td>Finance &amp; Treasury</td>
+<td>Reconciliation, payouts, TDS/GST</td>
+<td>Medium</td>
+<td>High</td>
+<td>Ledger that ties every rupee to a milestone and the PA escrow</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Payment Aggregator partner (RBI-authorised)</td>
+<td>Holds funds in escrow (S7)</td>
+<td>Medium</td>
+<td>High</td>
+<td>Clear instructions: hold, release, refund, split</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Legal &amp; Compliance</td>
+<td>Terms, RBI PA rules, DPDP Act 2023</td>
+<td>Medium</td>
+<td>High</td>
+<td>No direct holding of customer funds; consent and data minimisation</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Customer Support</td>
+<td>Handles tickets today</td>
+<td>Medium</td>
+<td>Low</td>
+<td>Fewer “he stopped replying” tickets; self-serve status</td>
+<td>I</td>
+</tr>
+<tr>
+<td>Product &amp; Engineering</td>
+<td>Builds KeptWord</td>
+<td>High</td>
+<td>Medium</td>
+<td>Unambiguous FR/NFR, acceptance criteria and priorities</td>
+<td>R</td>
+</tr>
+</tbody>
+</table>
+<h2 id="6-as-is-process-today">6. As-is process (today)</h2>
+<div class="lanes"><div class="lane"><div class="ln">Client</div><div class="row"><div class="step pain"><b>A1</b>Posts a brief in chat; scope lives in messages</div><div class="gap" aria-hidden="true"></div><div class="gap" aria-hidden="true"></div><div class="gap" aria-hidden="true"></div><div class="step pain"><b>A5</b>Freelancer goes quiet → client chases for ~23 days</div><div class="gap" aria-hidden="true"></div><div class="gap" aria-hidden="true"></div><div class="gap" aria-hidden="true"></div></div></div><div class="lane"><div class="ln">Freelancer</div><div class="row"><div class="gap" aria-hidden="true"></div><div class="step pain"><b>A2</b>Quotes a lump sum; 63% work without a written contract</div><div class="gap" aria-hidden="true"></div><div class="step step"><b>A4</b>Works; progress updates are ad hoc</div><div class="gap" aria-hidden="true"></div><div class="gap" aria-hidden="true"></div><div class="step pain"><b>A7</b>Or: delivers in full → client stops replying before final payment</div><div class="gap" aria-hidden="true"></div></div></div><div class="lane"><div class="ln">Gigsquare</div><div class="row"><div class="gap" aria-hidden="true"></div><div class="gap" aria-hidden="true"></div><div class="gap" aria-hidden="true"></div><div class="gap" aria-hidden="true"></div><div class="gap" aria-hidden="true"></div><div class="step pain"><b>A6</b>Support ticket; platform cannot see off-platform money</div><div class="gap" aria-hidden="true"></div><div class="gap" aria-hidden="true"></div></div></div><div class="lane"><div class="ln">Money</div><div class="row"><div class="gap" aria-hidden="true"></div><div class="gap" aria-hidden="true"></div><div class="step pain"><b>A3</b>Client sends 30-50% advance by UPI / bank, off-platform</div><div class="gap" aria-hidden="true"></div><div class="gap" aria-hidden="true"></div><div class="gap" aria-hidden="true"></div><div class="gap" aria-hidden="true"></div><div class="step pain"><b>A8</b>Nothing to refund or release; loss written off</div></div></div></div>
+
+<p>Pain points (red): scope in chat only (A1-A2), money moves off-platform so Gigsquare cannot protect it (A3, A6), silence is noticed only after ~23 days (A5), and there is nothing to release or refund (A8).</p>
+<h2 id="7-to-be-process-with-keptword">7. To-be process (with KeptWord)</h2>
+<div class="lanes"><div class="lane"><div class="ln">Client</div><div class="row"><div class="step new"><b>T1</b>Builds a scope with 2-6 milestones from a template; both sign</div><div class="gap" aria-hidden="true"></div><div class="gap" aria-hidden="true"></div><div class="gap" aria-hidden="true"></div><div class="gap" aria-hidden="true"></div><div class="step step"><b>T6</b>Approves, requests changes (max 2 rounds) or disputes within 7 days</div><div class="gap" aria-hidden="true"></div><div class="gap" aria-hidden="true"></div></div></div><div class="lane"><div class="ln">Freelancer</div><div class="row"><div class="gap" aria-hidden="true"></div><div class="gap" aria-hidden="true"></div><div class="step new"><b>T3</b>Sees “Funded ✓” and starts; posts check-ins every 72 h</div><div class="gap" aria-hidden="true"></div><div class="step step"><b>T5</b>Submits milestone with evidence (files, links, demo)</div><div class="gap" aria-hidden="true"></div><div class="gap" aria-hidden="true"></div><div class="gap" aria-hidden="true"></div></div></div><div class="lane"><div class="ln">KeptWord</div><div class="row"><div class="gap" aria-hidden="true"></div><div class="gap" aria-hidden="true"></div><div class="gap" aria-hidden="true"></div><div class="step new"><b>T4</b>Silence radar: no check-in in 72 h → nudge; 5 days → at-risk flag</div><div class="gap" aria-hidden="true"></div><div class="gap" aria-hidden="true"></div><div class="gap" aria-hidden="true"></div><div class="step new"><b>T8</b>Updates both accountability scores; next milestone is funded</div></div></div><div class="lane"><div class="ln">PA escrow</div><div class="row"><div class="gap" aria-hidden="true"></div><div class="step new"><b>T2</b>Client funds milestone 1 (only) into PA escrow</div><div class="gap" aria-hidden="true"></div><div class="gap" aria-hidden="true"></div><div class="gap" aria-hidden="true"></div><div class="gap" aria-hidden="true"></div><div class="step new"><b>T7</b>Release on approval or 7-day timeout; refund if freelancer is silent 10 days</div><div class="gap" aria-hidden="true"></div></div></div></div>
+
+<p>New controls (lime): signed milestone scope (T1), one milestone funded at a time (T2), visible funding and 72-hour check-ins (T3-T4), and timer-based release or refund (T7) feeding the accountability score (T8).</p>
+<h2 id="8-baseline-analysis-synthetic-data-sql-in-sql-baseline-kpis-sql">8. Baseline analysis (SYNTHETIC data, SQL in <code>sql/baseline_kpis.sql</code>)</h2>
+<p><strong>Ghost rates by advance size</strong></p>
+<table>
+<thead>
+<tr>
+<th>Advance %</th>
+<th>Engagements</th>
+<th>Freelancer ghosted %</th>
+<th>Client ghosted %</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>332</td>
+<td>8.4</td>
+<td>14.5</td>
+</tr>
+<tr>
+<td>20</td>
+<td>394</td>
+<td>8.1</td>
+<td>8.1</td>
+</tr>
+<tr>
+<td>30</td>
+<td>729</td>
+<td>12.1</td>
+<td>8.5</td>
+</tr>
+<tr>
+<td>50</td>
+<td>767</td>
+<td>12.6</td>
+<td>6.9</td>
+</tr>
+<tr>
+<td>100</td>
+<td>178</td>
+<td>15.2</td>
+<td>3.9</td>
+</tr>
+</tbody>
+</table>
+<p>Bigger advances shift the risk to the client (freelancer ghosting climbs with the advance), while zero advance shifts it to the freelancer. Funding one milestone at a time balances both.</p>
+<p><strong>Failure rate and exposure by number of milestones</strong></p>
+<table>
+<thead>
+<tr>
+<th>Milestones</th>
+<th>Engagements</th>
+<th>Failure %</th>
+<th>Avg ₹ stranded per failure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>1280</td>
+<td>27.1</td>
+<td>₹30,960</td>
+</tr>
+<tr>
+<td>2</td>
+<td>572</td>
+<td>25.3</td>
+<td>₹20,532</td>
+</tr>
+<tr>
+<td>3</td>
+<td>374</td>
+<td>27.0</td>
+<td>₹14,429</td>
+</tr>
+<tr>
+<td>4</td>
+<td>174</td>
+<td>20.1</td>
+<td>₹11,898</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Written terms</strong></p>
+<table>
+<thead>
+<tr>
+<th>Terms</th>
+<th>Engagements</th>
+<th>Failure %</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Written contract</td>
+<td>884</td>
+<td>20.9</td>
+</tr>
+<tr>
+<td>Chat / verbal only</td>
+<td>1516</td>
+<td>29.2</td>
+</tr>
+</tbody>
+</table>
+<h2 id="9-functional-requirements">9. Functional requirements</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Area</th>
+<th>Requirement</th>
+<th>Priority (MoSCoW)</th>
+<th>Objective</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FR-01</td>
+<td>Scope</td>
+<td>The system shall let a client and freelancer build a scope of 1-6 milestones, each with deliverables, acceptance criteria, amount and due date.</td>
+<td>Must</td>
+<td>BO-1, BO-2</td>
+</tr>
+<tr>
+<td>FR-02</td>
+<td>Scope</td>
+<td>The system shall offer milestone templates per category (web, design, content, video, apps, data, marketing).</td>
+<td>Should</td>
+<td>BO-1</td>
+</tr>
+<tr>
+<td>FR-03</td>
+<td>Scope</td>
+<td>Both parties shall e-sign the scope before any milestone can be funded; every later change creates a new signed version.</td>
+<td>Must</td>
+<td>BO-1, BO-2</td>
+</tr>
+<tr>
+<td>FR-04</td>
+<td>Funding</td>
+<td>The client shall fund one milestone at a time into the PA partner's escrow via UPI, card or net banking.</td>
+<td>Must</td>
+<td>BO-3, BO-5</td>
+</tr>
+<tr>
+<td>FR-05</td>
+<td>Funding</td>
+<td>The freelancer shall see a ‘Funded’ status with amount and timestamp before work on that milestone starts.</td>
+<td>Must</td>
+<td>BO-2</td>
+</tr>
+<tr>
+<td>FR-06</td>
+<td>Funding</td>
+<td>Advances above one milestone shall be blocked unless the client opts in with a warning showing the exposure in ₹.</td>
+<td>Should</td>
+<td>BO-3</td>
+</tr>
+<tr>
+<td>FR-07</td>
+<td>Check-ins</td>
+<td>The freelancer shall post a check-in (note + optional file) at least every 72 hours while a milestone is funded.</td>
+<td>Must</td>
+<td>BO-4</td>
+</tr>
+<tr>
+<td>FR-08</td>
+<td>Check-ins</td>
+<td>The system shall nudge the silent party by app, e-mail and WhatsApp after 72 hours without a check-in or reply.</td>
+<td>Must</td>
+<td>BO-4</td>
+</tr>
+<tr>
+<td>FR-09</td>
+<td>Check-ins</td>
+<td>After 5 days of silence the engagement shall be flagged ‘At risk’ to both parties and Trust &amp; Safety.</td>
+<td>Must</td>
+<td>BO-4</td>
+</tr>
+<tr>
+<td>FR-10</td>
+<td>Delivery</td>
+<td>The freelancer shall submit a milestone with evidence (files, links, preview URL); submissions are timestamped and hashed.</td>
+<td>Must</td>
+<td>BO-2</td>
+</tr>
+<tr>
+<td>FR-11</td>
+<td>Delivery</td>
+<td>The client shall approve, request changes (max 2 rounds per milestone) or open a dispute within 7 days of submission.</td>
+<td>Must</td>
+<td>BO-2</td>
+</tr>
+<tr>
+<td>FR-12</td>
+<td>Release</td>
+<td>Funds shall auto-release to the freelancer if the client takes no action 7 days after submission.</td>
+<td>Must</td>
+<td>BO-2</td>
+</tr>
+<tr>
+<td>FR-13</td>
+<td>Release</td>
+<td>Funds shall auto-refund to the client if the freelancer is silent for 10 days on a funded milestone with no submission.</td>
+<td>Must</td>
+<td>BO-1, BO-3</td>
+</tr>
+<tr>
+<td>FR-14</td>
+<td>Disputes</td>
+<td>Either party shall open a dispute with a reason code and evidence; the funded amount stays frozen until resolved.</td>
+<td>Must</td>
+<td>BO-1, BO-2</td>
+</tr>
+<tr>
+<td>FR-15</td>
+<td>Disputes</td>
+<td>Mediators shall resolve with release, refund or a percentage split, with a written decision visible to both.</td>
+<td>Must</td>
+<td>BO-1, BO-2</td>
+</tr>
+<tr>
+<td>FR-16</td>
+<td>Accountability</td>
+<td>The system shall compute a 0-100 accountability score per user from on-time check-ins, releases, refunds and dispute outcomes.</td>
+<td>Should</td>
+<td>BO-1, BO-2</td>
+</tr>
+<tr>
+<td>FR-17</td>
+<td>Accountability</td>
+<td>Profiles shall show the score band and counts (engagements, on-time %, disputes lost) to the other party before signing.</td>
+<td>Should</td>
+<td>BO-1</td>
+</tr>
+<tr>
+<td>FR-18</td>
+<td>Identity</td>
+<td>Users shall complete PAN + bank account (penny-drop) verification before receiving or funding over ₹10,000.</td>
+<td>Must</td>
+<td>BO-1, BO-2</td>
+</tr>
+<tr>
+<td>FR-19</td>
+<td>Finance</td>
+<td>The system shall keep a double-entry ledger mapping every fund, release, refund and fee to a milestone and PA reference.</td>
+<td>Must</td>
+<td>BO-5</td>
+</tr>
+<tr>
+<td>FR-20</td>
+<td>Finance</td>
+<td>The system shall generate GST-ready invoices and show TDS where applicable on each release.</td>
+<td>Could</td>
+<td>BO-5</td>
+</tr>
+<tr>
+<td>FR-21</td>
+<td>Reporting</td>
+<td>Ops shall see a dashboard of ghost rate, at-risk engagements, stranded ₹, dispute ageing and on-platform share.</td>
+<td>Should</td>
+<td>BO-1..5</td>
+</tr>
+<tr>
+<td>FR-22</td>
+<td>Migration</td>
+<td>A client paying off-platform shall be able to convert the remaining amount into funded milestones in under 3 minutes.</td>
+<td>Could</td>
+<td>BO-5</td>
+</tr>
+</tbody>
+</table>
+<h2 id="10-non-functional-requirements">10. Non-functional requirements</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Category</th>
+<th>Requirement</th>
+<th>Priority</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NFR-01</td>
+<td>Compliance</td>
+<td>KeptWord never holds customer funds itself; all money sits in the RBI-authorised PA partner's escrow (S7).</td>
+<td>Must</td>
+</tr>
+<tr>
+<td>NFR-02</td>
+<td>Compliance</td>
+<td>Personal data is processed with consent and minimised per the DPDP Act 2023; KYC documents are retained only as long as required.</td>
+<td>Must</td>
+</tr>
+<tr>
+<td>NFR-03</td>
+<td>Security</td>
+<td>PII and bank details encrypted at rest (AES-256) and in transit (TLS 1.2+); role-based access for mediators and ops.</td>
+<td>Must</td>
+</tr>
+<tr>
+<td>NFR-04</td>
+<td>Integrity</td>
+<td>Ledger and PA statements reconcile daily with zero unexplained differences; release/refund calls are idempotent.</td>
+<td>Must</td>
+</tr>
+<tr>
+<td>NFR-05</td>
+<td>Availability</td>
+<td>99.9% monthly uptime for funding, submission and release APIs.</td>
+<td>Must</td>
+</tr>
+<tr>
+<td>NFR-06</td>
+<td>Performance</td>
+<td>Funding and release confirmations shown in &lt; 3 s (p95); dashboards load in &lt; 2 s.</td>
+<td>Should</td>
+</tr>
+<tr>
+<td>NFR-07</td>
+<td>Timeliness</td>
+<td>Auto-release and auto-refund jobs run within 15 minutes of the deadline.</td>
+<td>Must</td>
+</tr>
+<tr>
+<td>NFR-08</td>
+<td>Auditability</td>
+<td>Every state change (who, what, when, before/after) is written to an append-only audit log kept 8 years.</td>
+<td>Must</td>
+</tr>
+<tr>
+<td>NFR-09</td>
+<td>Accessibility</td>
+<td>Web and app flows meet WCAG 2.1 AA; key flows work on 4G and low-end Android.</td>
+<td>Should</td>
+</tr>
+<tr>
+<td>NFR-10</td>
+<td>Localisation</td>
+<td>Notifications in English, Hindi and Kannada at launch; amounts in ₹ with Indian digit grouping.</td>
+<td>Could</td>
+</tr>
+<tr>
+<td>NFR-11</td>
+<td>Fairness</td>
+<td>Accountability score inputs and formula are documented to users; scores can be appealed.</td>
+<td>Should</td>
+</tr>
+<tr>
+<td>NFR-12</td>
+<td>Scalability</td>
+<td>Handles 10x current volume (24,000 engagements/yr) without re-architecture.</td>
+<td>Should</td>
+</tr>
+</tbody>
+</table>
+<h2 id="11-business-rules">11. Business rules</h2>
+<ul>
+<li>BR-1: Only one milestone may be funded and open at a time unless the client opts in to a larger advance (FR-06).</li>
+<li>BR-2: Review window 7 days from submission; no action = release (FR-12).</li>
+<li>BR-3: 10 days of freelancer silence on a funded milestone with no submission = refund (FR-13).</li>
+<li>BR-4: Maximum 2 change-request rounds per milestone (FR-11).</li>
+<li>BR-5: Funds under dispute stay frozen in escrow; only a mediator decision can release, refund or split (FR-14, FR-15).</li>
+</ul>
+<h2 id="12-user-stories">12. User stories</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Persona</th>
+<th>Story</th>
+<th>Acceptance criteria</th>
+<th>Requirements</th>
+<th>Priority</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>US-01</td>
+<td>Client</td>
+<td>As a client, I want to split a project into milestones so I only risk one milestone's money at a time.</td>
+<td>Given a ₹60,000 project, when I add 3 milestones totalling ₹60,000, then I can sign and fund only milestone 1.</td>
+<td>FR-01, FR-02, FR-03, FR-04, FR-06</td>
+<td>Must</td>
+<td>5</td>
+</tr>
+<tr>
+<td>US-02</td>
+<td>Freelancer</td>
+<td>As a freelancer, I want to see that a milestone is funded before I start, so I never work for free.</td>
+<td>Given the client funded M1, when I open the engagement, then I see ‘Funded ₹20,000’ with the PA reference and time.</td>
+<td>FR-05</td>
+<td>Must</td>
+<td>3</td>
+</tr>
+<tr>
+<td>US-03</td>
+<td>Client</td>
+<td>As a client, I want to be nudged and then protected when my freelancer stops replying.</td>
+<td>Given no check-in for 72 h, then the freelancer is nudged; at 5 days both see ‘At risk’; at 10 days with no submission my M1 is refunded.</td>
+<td>FR-07, FR-08, FR-09, FR-13</td>
+<td>Must</td>
+<td>8</td>
+</tr>
+<tr>
+<td>US-04</td>
+<td>Freelancer</td>
+<td>As a freelancer, I want my payment to release automatically if the client never reviews my work.</td>
+<td>Given I submitted M2 with evidence, when 7 days pass with no client action, then funds release and I am notified.</td>
+<td>FR-10, FR-12</td>
+<td>Must</td>
+<td>5</td>
+</tr>
+<tr>
+<td>US-05</td>
+<td>Client</td>
+<td>As a client, I want to request changes a limited number of times so feedback stays fair for both sides.</td>
+<td>Given a submission, I can request changes twice; on a third round the only options are approve or dispute.</td>
+<td>FR-11</td>
+<td>Must</td>
+<td>3</td>
+</tr>
+<tr>
+<td>US-06</td>
+<td>Freelancer</td>
+<td>As a freelancer, I want a quick check-in button so staying accountable takes seconds.</td>
+<td>Given a funded milestone, when I tap ‘Check in’ with a note, then the 72 h timer resets and the client sees the note.</td>
+<td>FR-07</td>
+<td>Must</td>
+<td>2</td>
+</tr>
+<tr>
+<td>US-07</td>
+<td>Client</td>
+<td>As a client, I want to see a freelancer's accountability record before I sign.</td>
+<td>Given a profile, then I see score band, engagements, on-time check-in % and disputes lost.</td>
+<td>FR-16, FR-17</td>
+<td>Should</td>
+<td>5</td>
+</tr>
+<tr>
+<td>US-08</td>
+<td>Mediator</td>
+<td>As a mediator, I want all evidence and the signed scope in one view so I can rule within 10 working days.</td>
+<td>Given an open dispute, then I see scope version, check-ins, submissions, chat and can decide release, refund or split.</td>
+<td>FR-14, FR-15</td>
+<td>Must</td>
+<td>8</td>
+</tr>
+<tr>
+<td>US-09</td>
+<td>Finance</td>
+<td>As a finance analyst, I want every rupee tied to a milestone so daily reconciliation with the PA is automatic.</td>
+<td>Given yesterday's PA statement, when recon runs, then every line matches a ledger entry or is raised as an exception.</td>
+<td>FR-19, NFR-04</td>
+<td>Must</td>
+<td>8</td>
+</tr>
+<tr>
+<td>US-10</td>
+<td>Freelancer</td>
+<td>As a freelancer, I want GST-ready invoices generated on each release so I don't build them by hand.</td>
+<td>Given a release, then a numbered invoice PDF with GSTIN (if any) and TDS line is available.</td>
+<td>FR-20</td>
+<td>Could</td>
+<td>3</td>
+</tr>
+<tr>
+<td>US-11</td>
+<td>Trust &amp; Safety</td>
+<td>As a T&amp;S analyst, I want an at-risk queue so I can step in before money is lost.</td>
+<td>Given engagements flagged at risk, then I see them sorted by funded ₹ and days silent, and can contact either party.</td>
+<td>FR-09, FR-21</td>
+<td>Should</td>
+<td>5</td>
+</tr>
+<tr>
+<td>US-12</td>
+<td>Client</td>
+<td>As a client already paying off-platform, I want to move the rest of the project into milestones.</td>
+<td>Given an existing chat deal, when I enter the balance and milestones, then both sign and M-next is fundable in &lt; 3 min.</td>
+<td>FR-22</td>
+<td>Could</td>
+<td>5</td>
+</tr>
+<tr>
+<td>US-13</td>
+<td>Both</td>
+<td>As any user, I want identity checks above ₹10,000 so the other party is a real, traceable person.</td>
+<td>Given a funding or payout over ₹10,000, then PAN and penny-drop bank checks must pass first.</td>
+<td>FR-18</td>
+<td>Must</td>
+<td>5</td>
+</tr>
+<tr>
+<td>US-14</td>
+<td>Head of Marketplace</td>
+<td>As the sponsor, I want a live KPI view so I know if KeptWord is cutting ghosting.</td>
+<td>Then the dashboard shows ghost rates, stranded ₹, detect days, dispute ageing and on-platform share vs baseline.</td>
+<td>FR-21</td>
+<td>Should</td>
+<td>5</td>
+</tr>
+</tbody>
+</table>
+<p>Jira-ready import: <code>docs/user-stories-jira.csv</code>.</p>
+<h2 id="13-requirements-traceability-matrix">13. Requirements traceability matrix</h2>
+<table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Area</th>
+<th>Priority</th>
+<th>Business objective</th>
+<th>User stories</th>
+<th>Test case</th>
+<th>KPI</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FR-01</td>
+<td>Scope</td>
+<td>Must</td>
+<td>BO-1, BO-2</td>
+<td>US-01</td>
+<td>TC-01</td>
+<td>Client ghost rate; Dispute resolution time; Freelancer ghost rate; Milestones released on time (North Star); Written-scope coverage</td>
+<td>Approved for build</td>
+</tr>
+<tr>
+<td>FR-02</td>
+<td>Scope</td>
+<td>Should</td>
+<td>BO-1</td>
+<td>US-01</td>
+<td>TC-02</td>
+<td>Dispute resolution time; Freelancer ghost rate; Milestones released on time (North Star); Written-scope coverage</td>
+<td>Backlog</td>
+</tr>
+<tr>
+<td>FR-03</td>
+<td>Scope</td>
+<td>Must</td>
+<td>BO-1, BO-2</td>
+<td>US-01</td>
+<td>TC-03</td>
+<td>Client ghost rate; Dispute resolution time; Freelancer ghost rate; Milestones released on time (North Star); Written-scope coverage</td>
+<td>Approved for build</td>
+</tr>
+<tr>
+<td>FR-04</td>
+<td>Funding</td>
+<td>Must</td>
+<td>BO-3, BO-5</td>
+<td>US-01</td>
+<td>TC-04</td>
+<td>Milestones released on time (North Star); On-platform value share; Stranded ₹ per failure</td>
+<td>Approved for build</td>
+</tr>
+<tr>
+<td>FR-05</td>
+<td>Funding</td>
+<td>Must</td>
+<td>BO-2</td>
+<td>US-02</td>
+<td>TC-05</td>
+<td>Client ghost rate; Dispute resolution time; Milestones released on time (North Star); Written-scope coverage</td>
+<td>Approved for build</td>
+</tr>
+<tr>
+<td>FR-06</td>
+<td>Funding</td>
+<td>Should</td>
+<td>BO-3</td>
+<td>US-01</td>
+<td>TC-06</td>
+<td>Milestones released on time (North Star); Stranded ₹ per failure</td>
+<td>Backlog</td>
+</tr>
+<tr>
+<td>FR-07</td>
+<td>Check-ins</td>
+<td>Must</td>
+<td>BO-4</td>
+<td>US-03, US-06</td>
+<td>TC-07</td>
+<td>Days to detect silence; Milestones released on time (North Star)</td>
+<td>Approved for build</td>
+</tr>
+<tr>
+<td>FR-08</td>
+<td>Check-ins</td>
+<td>Must</td>
+<td>BO-4</td>
+<td>US-03</td>
+<td>TC-08</td>
+<td>Days to detect silence; Milestones released on time (North Star)</td>
+<td>Approved for build</td>
+</tr>
+<tr>
+<td>FR-09</td>
+<td>Check-ins</td>
+<td>Must</td>
+<td>BO-4</td>
+<td>US-03, US-11</td>
+<td>TC-09</td>
+<td>Days to detect silence; Milestones released on time (North Star)</td>
+<td>Approved for build</td>
+</tr>
+<tr>
+<td>FR-10</td>
+<td>Delivery</td>
+<td>Must</td>
+<td>BO-2</td>
+<td>US-04</td>
+<td>TC-10</td>
+<td>Client ghost rate; Dispute resolution time; Milestones released on time (North Star); Written-scope coverage</td>
+<td>Approved for build</td>
+</tr>
+<tr>
+<td>FR-11</td>
+<td>Delivery</td>
+<td>Must</td>
+<td>BO-2</td>
+<td>US-05</td>
+<td>TC-11</td>
+<td>Client ghost rate; Dispute resolution time; Milestones released on time (North Star); Written-scope coverage</td>
+<td>Approved for build</td>
+</tr>
+<tr>
+<td>FR-12</td>
+<td>Release</td>
+<td>Must</td>
+<td>BO-2</td>
+<td>US-04</td>
+<td>TC-12</td>
+<td>Client ghost rate; Dispute resolution time; Milestones released on time (North Star); Written-scope coverage</td>
+<td>Approved for build</td>
+</tr>
+<tr>
+<td>FR-13</td>
+<td>Release</td>
+<td>Must</td>
+<td>BO-1, BO-3</td>
+<td>US-03</td>
+<td>TC-13</td>
+<td>Dispute resolution time; Freelancer ghost rate; Milestones released on time (North Star); Stranded ₹ per failure; Written-scope coverage</td>
+<td>Approved for build</td>
+</tr>
+<tr>
+<td>FR-14</td>
+<td>Disputes</td>
+<td>Must</td>
+<td>BO-1, BO-2</td>
+<td>US-08</td>
+<td>TC-14</td>
+<td>Client ghost rate; Dispute resolution time; Freelancer ghost rate; Milestones released on time (North Star); Written-scope coverage</td>
+<td>Approved for build</td>
+</tr>
+<tr>
+<td>FR-15</td>
+<td>Disputes</td>
+<td>Must</td>
+<td>BO-1, BO-2</td>
+<td>US-08</td>
+<td>TC-15</td>
+<td>Client ghost rate; Dispute resolution time; Freelancer ghost rate; Milestones released on time (North Star); Written-scope coverage</td>
+<td>Approved for build</td>
+</tr>
+<tr>
+<td>FR-16</td>
+<td>Accountability</td>
+<td>Should</td>
+<td>BO-1, BO-2</td>
+<td>US-07</td>
+<td>TC-16</td>
+<td>Client ghost rate; Dispute resolution time; Freelancer ghost rate; Milestones released on time (North Star); Written-scope coverage</td>
+<td>Backlog</td>
+</tr>
+<tr>
+<td>FR-17</td>
+<td>Accountability</td>
+<td>Should</td>
+<td>BO-1</td>
+<td>US-07</td>
+<td>TC-17</td>
+<td>Dispute resolution time; Freelancer ghost rate; Milestones released on time (North Star); Written-scope coverage</td>
+<td>Backlog</td>
+</tr>
+<tr>
+<td>FR-18</td>
+<td>Identity</td>
+<td>Must</td>
+<td>BO-1, BO-2</td>
+<td>US-13</td>
+<td>TC-18</td>
+<td>Client ghost rate; Dispute resolution time; Freelancer ghost rate; Milestones released on time (North Star); Written-scope coverage</td>
+<td>Approved for build</td>
+</tr>
+<tr>
+<td>FR-19</td>
+<td>Finance</td>
+<td>Must</td>
+<td>BO-5</td>
+<td>US-09</td>
+<td>TC-19</td>
+<td>Milestones released on time (North Star); On-platform value share</td>
+<td>Approved for build</td>
+</tr>
+<tr>
+<td>FR-20</td>
+<td>Finance</td>
+<td>Could</td>
+<td>BO-5</td>
+<td>US-10</td>
+<td>TC-20</td>
+<td>Milestones released on time (North Star); On-platform value share</td>
+<td>Backlog</td>
+</tr>
+<tr>
+<td>FR-21</td>
+<td>Reporting</td>
+<td>Should</td>
+<td>BO-1, BO-2, BO-3, BO-4, BO-5</td>
+<td>US-11, US-14</td>
+<td>TC-21</td>
+<td>Client ghost rate; Days to detect silence; Dispute resolution time; Freelancer ghost rate; Milestones released on time (North Star); On-platform value share; Stranded ₹ per failure; Written-scope coverage</td>
+<td>Backlog</td>
+</tr>
+<tr>
+<td>FR-22</td>
+<td>Migration</td>
+<td>Could</td>
+<td>BO-5</td>
+<td>US-12</td>
+<td>TC-22</td>
+<td>Milestones released on time (North Star); On-platform value share</td>
+<td>Backlog</td>
+</tr>
+<tr>
+<td>NFR-01</td>
+<td>Compliance</td>
+<td>Must</td>
+<td>BO-1..5 (quality)</td>
+<td>(non-functional)</td>
+<td>NT-01</td>
+<td>Uptime / recon / audit checks</td>
+<td>Approved for build</td>
+</tr>
+<tr>
+<td>NFR-02</td>
+<td>Compliance</td>
+<td>Must</td>
+<td>BO-1..5 (quality)</td>
+<td>(non-functional)</td>
+<td>NT-02</td>
+<td>Uptime / recon / audit checks</td>
+<td>Approved for build</td>
+</tr>
+<tr>
+<td>NFR-03</td>
+<td>Security</td>
+<td>Must</td>
+<td>BO-1..5 (quality)</td>
+<td>(non-functional)</td>
+<td>NT-03</td>
+<td>Uptime / recon / audit checks</td>
+<td>Approved for build</td>
+</tr>
+<tr>
+<td>NFR-04</td>
+<td>Integrity</td>
+<td>Must</td>
+<td>BO-1..5 (quality)</td>
+<td>US-09</td>
+<td>NT-04</td>
+<td>Uptime / recon / audit checks</td>
+<td>Approved for build</td>
+</tr>
+<tr>
+<td>NFR-05</td>
+<td>Availability</td>
+<td>Must</td>
+<td>BO-1..5 (quality)</td>
+<td>(non-functional)</td>
+<td>NT-05</td>
+<td>Uptime / recon / audit checks</td>
+<td>Approved for build</td>
+</tr>
+<tr>
+<td>NFR-06</td>
+<td>Performance</td>
+<td>Should</td>
+<td>BO-1..5 (quality)</td>
+<td>(non-functional)</td>
+<td>NT-06</td>
+<td>Uptime / recon / audit checks</td>
+<td>Backlog</td>
+</tr>
+<tr>
+<td>NFR-07</td>
+<td>Timeliness</td>
+<td>Must</td>
+<td>BO-1..5 (quality)</td>
+<td>(non-functional)</td>
+<td>NT-07</td>
+<td>Uptime / recon / audit checks</td>
+<td>Approved for build</td>
+</tr>
+<tr>
+<td>NFR-08</td>
+<td>Auditability</td>
+<td>Must</td>
+<td>BO-1..5 (quality)</td>
+<td>(non-functional)</td>
+<td>NT-08</td>
+<td>Uptime / recon / audit checks</td>
+<td>Approved for build</td>
+</tr>
+<tr>
+<td>NFR-09</td>
+<td>Accessibility</td>
+<td>Should</td>
+<td>BO-1..5 (quality)</td>
+<td>(non-functional)</td>
+<td>NT-09</td>
+<td>Uptime / recon / audit checks</td>
+<td>Backlog</td>
+</tr>
+<tr>
+<td>NFR-10</td>
+<td>Localisation</td>
+<td>Could</td>
+<td>BO-1..5 (quality)</td>
+<td>(non-functional)</td>
+<td>NT-10</td>
+<td>Uptime / recon / audit checks</td>
+<td>Backlog</td>
+</tr>
+<tr>
+<td>NFR-11</td>
+<td>Fairness</td>
+<td>Should</td>
+<td>BO-1..5 (quality)</td>
+<td>(non-functional)</td>
+<td>NT-11</td>
+<td>Uptime / recon / audit checks</td>
+<td>Backlog</td>
+</tr>
+<tr>
+<td>NFR-12</td>
+<td>Scalability</td>
+<td>Should</td>
+<td>BO-1..5 (quality)</td>
+<td>(non-functional)</td>
+<td>NT-12</td>
+<td>Uptime / recon / audit checks</td>
+<td>Backlog</td>
+</tr>
+</tbody>
+</table>
+<h2 id="14-kpis-and-targets">14. KPIs and targets</h2>
+<table>
+<thead>
+<tr>
+<th>KPI</th>
+<th>Baseline (SYNTHETIC)</th>
+<th>Target (2 quarters after launch)</th>
+<th>Definition</th>
+<th>Objective</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Freelancer ghost rate</td>
+<td>11.3%</td>
+<td>≤ 4%</td>
+<td>% of engagements where the freelancer stops responding after an advance or funded milestone</td>
+<td>BO-1</td>
+</tr>
+<tr>
+<td>Client ghost rate</td>
+<td>8.4%</td>
+<td>≤ 3%</td>
+<td>% of engagements where the client stops responding after delivery</td>
+<td>BO-2</td>
+</tr>
+<tr>
+<td>Stranded ₹ per failure</td>
+<td>₹21,620</td>
+<td>−60%</td>
+<td>Average ₹ unpaid or unrecovered per failed engagement</td>
+<td>BO-3</td>
+</tr>
+<tr>
+<td>Days to detect silence</td>
+<td>22.9 days</td>
+<td>≤ 5 days</td>
+<td>Days from last contact until the problem is visible to the other party / platform</td>
+<td>BO-4</td>
+</tr>
+<tr>
+<td>On-platform value share</td>
+<td>41.0%</td>
+<td>≥ 75%</td>
+<td>% of engagement value paid through funded milestones</td>
+<td>BO-5</td>
+</tr>
+<tr>
+<td>Written-scope coverage</td>
+<td>36.8%</td>
+<td>100%</td>
+<td>% of funded engagements with a signed milestone scope</td>
+<td>BO-1, BO-2</td>
+</tr>
+<tr>
+<td>Milestones released on time (North Star)</td>
+<td>Not measured today</td>
+<td>≥ 90%</td>
+<td>% of submitted milestones released (approved or auto) within 7 days</td>
+<td>All</td>
+</tr>
+<tr>
+<td>Dispute resolution time</td>
+<td>Not measured today</td>
+<td>≤ 10 working days</td>
+<td>Median working days from dispute open to decision</td>
+<td>BO-1, BO-2</td>
+</tr>
+</tbody>
+</table>
+<h2 id="15-risks">15. Risks</h2>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Risk</th>
+<th>Likelihood</th>
+<th>Mitigation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R1</td>
+<td>Clients refuse to pre-fund and keep paying off-platform</td>
+<td>High</td>
+<td>Show exposure in ₹ (FR-06); launch with zero client fee on first 3 milestones</td>
+</tr>
+<tr>
+<td>R2</td>
+<td>Freelancers game check-ins with empty notes</td>
+<td>Medium</td>
+<td>Score weights submissions &amp; approvals more than check-ins; T&amp;S sampling</td>
+</tr>
+<tr>
+<td>R3</td>
+<td>Dispute desk overload at launch</td>
+<td>Medium</td>
+<td>Change-request limit, evidence templates, split suggestions; staff 1 mediator / 400 active engagements</td>
+</tr>
+<tr>
+<td>R4</td>
+<td>PA partner downtime delays releases</td>
+<td>Low</td>
+<td>Idempotent retries, status page, NFR-07 alerting; second PA as fallback in phase 2</td>
+</tr>
+<tr>
+<td>R5</td>
+<td>Score perceived as unfair</td>
+<td>Medium</td>
+<td>Published formula + appeals (NFR-11)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="16-assumptions-and-constraints">16. Assumptions and constraints</h2>
+<ul>
+<li>Gigsquare partners with an existing RBI-authorised Payment Aggregator that offers escrow / split settlement; KeptWord does not seek its own licence.</li>
+<li>Baseline numbers come from a SYNTHETIC ledger of 2,400 FY2025-26 engagements modelled on the public survey ranges in Sources; they are illustrative, not real company data.</li>
+<li>Timers (72 h check-in, 7-day review, 10-day silent refund) are starting values to be tuned in pilot; the 7-day review is shorter than Upwork's 14 days (S8) because Indian projects are smaller and faster.</li>
+<li>Out of scope for v1: hourly contracts, international clients and FX, legal recovery of off-platform losses.</li>
+</ul>
+<h2 id="17-sources">17. Sources</h2>
+<ul>
+<li><strong>S1</strong> Razorpay Fix My Itch: “Why do freelancers ghost projects after partial payments without accountability systems?” (B2B Services, Itch score 76). <a href="https://razorpay.com/m/fix-my-itch/">https://razorpay.com/m/fix-my-itch/</a></li>
+<li><strong>S2</strong> NITI Aayog (June 2022), India’s Booming Gig and Platform Economy: 7.7 million gig workers in 2020-21, 23.5 million expected by 2029-30. <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=1837277">https://www.pib.gov.in/PressReleasePage.aspx?PRID=1837277</a></li>
+<li><strong>S3</strong> The Hindu (Jan 2018) on a PayPal survey of 500 Indian freelancers: ~61% have not been paid at least once; many are paid 2-4 weeks after invoicing. <a href="https://www.thehindu.com/business/india-largest-market-for-freelancers/article22406109.ece">https://www.thehindu.com/business/india-largest-market-for-freelancers/article22406109.ece</a></li>
+<li><strong>S4</strong> Razorpay blog: 58% of freelancers have experienced not getting paid at all for their work. <a href="https://razorpay.com/blog/individual-business-and-freelancers/">https://razorpay.com/blog/individual-business-and-freelancers/</a></li>
+<li><strong>S5</strong> Workafy survey of 200 freelancers (2023): ~72% faced payments delayed by months or cancelled. <a href="https://www.linkedin.com/feed/update/urn:li:activity:7042470385287634944">https://www.linkedin.com/feed/update/urn:li:activity:7042470385287634944</a></li>
+<li><strong>S6</strong> OnEntrepreneur (Sep 2026): India has no statutory advance/milestone payment protection for freelancers; Skynova survey: ~4 in 10 freelancers lost income to an invoice dispute. <a href="https://onentrepreneur.com/what-business-owners-get-wrong-about-freelance-hiring-risk/">https://onentrepreneur.com/what-business-owners-get-wrong-about-freelance-hiring-risk/</a></li>
+<li><strong>S7</strong> RBI Guidelines on Regulation of Payment Aggregators and Payment Gateways (17 Mar 2020): PAs must hold collected funds in an escrow account with a scheduled commercial bank. <a href="https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=11822">https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=11822</a></li>
+<li><strong>S8</strong> Upwork Help: funded fixed-price milestones; the client has 14 days to review submitted work before funds auto-release. <a href="https://support.upwork.com/hc/en-us/articles/211063718-How-payments-for-milestones-and-fixed-price-contracts-work">https://support.upwork.com/hc/en-us/articles/211063718-How-payments-for-milestones-and-fixed-price-contracts-work</a></li>
+</ul>
+<hr />
+<p>Prepared by Payaswini N as a Business Analyst portfolio case study. Gigsquare and all engagement data are SYNTHETIC; the market facts above are real and cited.</p></main>
+<footer><div class="wrap" style="display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center">
+<p style="margin:0">Business Analyst case study by <a href="https://payaswini-portfolio-seven.vercel.app/">Payaswini N</a> · <a href="https://github.com/payaswini126/freelancer-milestone-escrow-brd">Source on GitHub</a> · Problem from <a href="https://razorpay.com/m/fix-my-itch/">Razorpay Fix My Itch</a></p>
+<p class="mono" style="margin:0">2026 Edition · BA Project No.03 · Gigsquare data is SYNTHETIC</p></div></footer>
+<script src="/vendor/lenis.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/motion@11.11.13/dist/motion.js" defer></script>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>
