@@ -1,0 +1,35 @@
+Requirement,Area,Priority,Business objective,User stories,Test case,KPI,Status
+FR-01,Scope,Must,"BO-1, BO-2",US-01,TC-01,Client ghost rate; Dispute resolution time; Freelancer ghost rate; Milestones released on time (North Star); Written-scope coverage,Approved for build
+FR-02,Scope,Should,BO-1,US-01,TC-02,Dispute resolution time; Freelancer ghost rate; Milestones released on time (North Star); Written-scope coverage,Backlog
+FR-03,Scope,Must,"BO-1, BO-2",US-01,TC-03,Client ghost rate; Dispute resolution time; Freelancer ghost rate; Milestones released on time (North Star); Written-scope coverage,Approved for build
+FR-04,Funding,Must,"BO-3, BO-5",US-01,TC-04,Milestones released on time (North Star); On-platform value share; Stranded ₹ per failure,Approved for build
+FR-05,Funding,Must,BO-2,US-02,TC-05,Client ghost rate; Dispute resolution time; Milestones released on time (North Star); Written-scope coverage,Approved for build
+FR-06,Funding,Should,BO-3,US-01,TC-06,Milestones released on time (North Star); Stranded ₹ per failure,Backlog
+FR-07,Check-ins,Must,BO-4,"US-03, US-06",TC-07,Days to detect silence; Milestones released on time (North Star),Approved for build
+FR-08,Check-ins,Must,BO-4,US-03,TC-08,Days to detect silence; Milestones released on time (North Star),Approved for build
+FR-09,Check-ins,Must,BO-4,"US-03, US-11",TC-09,Days to detect silence; Milestones released on time (North Star),Approved for build
+FR-10,Delivery,Must,BO-2,US-04,TC-10,Client ghost rate; Dispute resolution time; Milestones released on time (North Star); Written-scope coverage,Approved for build
+FR-11,Delivery,Must,BO-2,US-05,TC-11,Client ghost rate; Dispute resolution time; Milestones released on time (North Star); Written-scope coverage,Approved for build
+FR-12,Release,Must,BO-2,US-04,TC-12,Client ghost rate; Dispute resolution time; Milestones released on time (North Star); Written-scope coverage,Approved for build
+FR-13,Release,Must,"BO-1, BO-3",US-03,TC-13,Dispute resolution time; Freelancer ghost rate; Milestones released on time (North Star); Stranded ₹ per failure; Written-scope coverage,Approved for build
+FR-14,Disputes,Must,"BO-1, BO-2",US-08,TC-14,Client ghost rate; Dispute resolution time; Freelancer ghost rate; Milestones released on time (North Star); Written-scope coverage,Approved for build
+FR-15,Disputes,Must,"BO-1, BO-2",US-08,TC-15,Client ghost rate; Dispute resolution time; Freelancer ghost rate; Milestones released on time (North Star); Written-scope coverage,Approved for build
+FR-16,Accountability,Should,"BO-1, BO-2",US-07,TC-16,Client ghost rate; Dispute resolution time; Freelancer ghost rate; Milestones released on time (North Star); Written-scope coverage,Backlog
+FR-17,Accountability,Should,BO-1,US-07,TC-17,Dispute resolution time; Freelancer ghost rate; Milestones released on time (North Star); Written-scope coverage,Backlog
+FR-18,Identity,Must,"BO-1, BO-2",US-13,TC-18,Client ghost rate; Dispute resolution time; Freelancer ghost rate; Milestones released on time (North Star); Written-scope coverage,Approved for build
+FR-19,Finance,Must,BO-5,US-09,TC-19,Milestones released on time (North Star); On-platform value share,Approved for build
+FR-20,Finance,Could,BO-5,US-10,TC-20,Milestones released on time (North Star); On-platform value share,Backlog
+FR-21,Reporting,Should,"BO-1, BO-2, BO-3, BO-4, BO-5","US-11, US-14",TC-21,Client ghost rate; Days to detect silence; Dispute resolution time; Freelancer ghost rate; Milestones released on time (North Star); On-platform value share; Stranded ₹ per failure; Written-scope coverage,Backlog
+FR-22,Migration,Could,BO-5,US-12,TC-22,Milestones released on time (North Star); On-platform value share,Backlog
+NFR-01,Compliance,Must,BO-1..5 (quality),(non-functional),NT-01,Uptime / recon / audit checks,Approved for build
+NFR-02,Compliance,Must,BO-1..5 (quality),(non-functional),NT-02,Uptime / recon / audit checks,Approved for build
+NFR-03,Security,Must,BO-1..5 (quality),(non-functional),NT-03,Uptime / recon / audit checks,Approved for build
+NFR-04,Integrity,Must,BO-1..5 (quality),US-09,NT-04,Uptime / recon / audit checks,Approved for build
+NFR-05,Availability,Must,BO-1..5 (quality),(non-functional),NT-05,Uptime / recon / audit checks,Approved for build
+NFR-06,Performance,Should,BO-1..5 (quality),(non-functional),NT-06,Uptime / recon / audit checks,Backlog
+NFR-07,Timeliness,Must,BO-1..5 (quality),(non-functional),NT-07,Uptime / recon / audit checks,Approved for build
+NFR-08,Auditability,Must,BO-1..5 (quality),(non-functional),NT-08,Uptime / recon / audit checks,Approved for build
+NFR-09,Accessibility,Should,BO-1..5 (quality),(non-functional),NT-09,Uptime / recon / audit checks,Backlog
+NFR-10,Localisation,Could,BO-1..5 (quality),(non-functional),NT-10,Uptime / recon / audit checks,Backlog
+NFR-11,Fairness,Should,BO-1..5 (quality),(non-functional),NT-11,Uptime / recon / audit checks,Backlog
+NFR-12,Scalability,Should,BO-1..5 (quality),(non-functional),NT-12,Uptime / recon / audit checks,Backlog
